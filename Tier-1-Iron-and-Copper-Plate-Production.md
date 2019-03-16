@@ -10,18 +10,18 @@ Consumes 9.5 MW.
 ## Ratios
 X Electric Mining Drill per 1 Ore Crusher
 
-36 Electric miners produce 24 Saphirite Ore
-8 Ore Crushers produce 24 Crushed Saphirite and *12 Crushed Stone
-8 Ore Sorters produce 12 Iron Ore, *6 Copper Ore, #Slag
-2 Blast furnaces produce 12 Iron Ingot
-4 Induction Furnace MK1 produce 120 Molten Iron
-12 Casting Machine MK1 produce #12 Iron Plate.
+* 36 Electric miners produce 24 Saphirite Ore
+* 8 Ore Crushers produce 24 Crushed Saphirite and *12 Crushed Stone
+* 8 Ore Sorters produce 12 Iron Ore, *6 Copper Ore, #Slag
+* 2 Blast furnaces produce 12 Iron Ingot
+* 4 Induction Furnace MK1 produce 120 Molten Iron
+* 12 Casting Machine MK1 produce #12 Iron Plate.
 
 # By-product Fabrication
 ## Copper Plates
-1 Blast furnace produce 6 Copper Ingot
-2 Induction Furnace MK1 produce 60 Molten Iron
-6 Casting Machine MK1 produce #6 Iron Plate.
+* 1 Blast furnace produce 6 Copper Ingot
+* 2 Induction Furnace MK1 produce 60 Molten Iron
+* Casting Machine MK1 produce #6 Iron Plate.
 
 ## Stones
-6 Assembling Machine 1 produce 6 Stone
+* 6 Assembling Machine 1 produce 6 Stone
