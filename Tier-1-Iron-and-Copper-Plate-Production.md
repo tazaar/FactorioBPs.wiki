@@ -8,8 +8,13 @@ The numbers are based on one second,
 A Total output of 12 Iron Plates, 6 Copper Plates, Slag & Stones on 3 outgoing belts and 3 Incoming belts.
 Consumes 9.5 MW.
 ## Ratios
-X Electric Mining Drill per 1 Ore Crusher
+* 3 Electric Mining Drill per 1 Ore Crusher
+* 1 Ore Sorter per 1 Ore Crusher
+* 1 Blast Furnace per 4 Ore Sorter
+* 2 Induction Furnace MK1 per 1 Blast Furnace
+* 3 Casting Machine MK1 per 1 Induction Furnace MK1
 
+## In Total
 * 36 Electric miners produce 24 Saphirite Ore
 * 8 Ore Crushers produce 24 Crushed Saphirite and *12 Crushed Stone
 * 8 Ore Sorters produce 12 Iron Ore, *6 Copper Ore, #Slag
